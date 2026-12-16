@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Dataset (until verified)
+data/pneumonia_dataset.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
